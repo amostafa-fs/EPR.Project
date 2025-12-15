@@ -1,0 +1,3 @@
+[submodule "EPR.Style"]
+	path = EPR.Style
+	url = https://github.com/amostafa-fs/EPR.Style.git
